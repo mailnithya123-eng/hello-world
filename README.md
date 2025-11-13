@@ -1,2 +1,2 @@
 # hello-world
-This repository is for practicing the GitHub Flow.
+My name is Nithya. This is my first project with Github. Lets all learn and grow together.Wishing everyone the best!
